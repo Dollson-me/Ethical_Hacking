@@ -29,15 +29,16 @@
 Pracuj wyłącznie na własnych maszynach lub w zatwierdzonym, izolowanym środowisku. Starsze systemy, narzędzia i przykłady nie są zaleceniami produkcyjnymi.
 
 ## Programy, biblioteki i technologie
-
-- **Systemy i laboratoria:** Kali Linux; Debian; Windows 7; Windows Recovery; Hiren’s BootCD; VirtualBox; VMware (alternatywa); Metasploitable; pfSense; Protectli; bWAPP; XAMPP.
-- **Recon i analiza sieci:** Cisco Talos; Check Point Threat Map; Fortinet Threat Map; Nmap; NSE/Lua; Vulscan; Netdiscover; Hping3; Masscan; Zenmap; Sparta; Wireshark; Netcat (nc); Telnet; Scapy; Shodan.
-- **On-path i TLS:** dsniff; arpspoof; Bettercap; Ettercap; XArp; iptables; SSLStrip; testssl.sh; OpenSSL; DNSSEC; HSTS.
-- **Hasła i skróty:** John the Ripper; John Jumbo; rar2john; zip2john; pdf2john; Hashcat; oclHashcat; GPUHASH.me; Free Password Hash Cracker; Crunch; CUPP; CeWL; Hydra; Medusa; Ncrack; RockYou; Fail2Ban; cap2hashcat; CUDA; OpenCL.
-- **Social Engineering:** HTTrack; SEToolkit; HiddenEye; ngrok; Sherlock; Sendmail; Bitly; WinRAR; Digispark; Arduino; Character Map; SpoofCard; KakaDo; Facebrok (historyczny przykład); BadUSB.
-- **Infrastruktura i uprawnienia:** CVE Details; CVE/MITRE; Exploit DB; SearchSploit; GHDB; Metasploit Framework; msfconsole; msfvenom; Meterpreter; BloodHound; SharpHound; Neo4j; Mimikatz; PsExec; AnyDesk; Regedit; BitLocker; net.exe; bcdedit; GRUB; gcc; g++; sudo; unshadow; FTP/TFTP/SCP; wget; curl.
-- **Web i aplikacje:** Apache HTTP Server; Nginx; IIS; PHP; ASP.NET; JSP; CGI; HTML; CSS; JavaScript; jQuery; AJAX; Angular; React; Vue; Backbone.js; Node.js; Fiddler; Burp Suite; OWASP ZAP; XSS Hunter; Firefox; Chrome; MySQL; MariaDB; Oracle Database; PostgreSQL; MongoDB; Redis; Cassandra; SQLMap.
-- **Skanery i raportowanie:** Nikto; Acunetix; Netsparker; Vega; WhatWeb; Wappalyzer; WPScan; CMS Explorer; DirBuster; dirb; BuiltWith; OWASP Top 10; OWASP WSTG; CVSS; MDN; Securitum; The Hacker News.
+| Obszar | Programy, platformy i narzędzia |
+|---|---|
+| **Systemy i laboratoria:** | Kali Linux; Debian; Windows 7; Windows Recovery; Hiren’s BootCD; VirtualBox; VMware (alternatywa); Metasploitable; pfSense; Protectli; bWAPP; XAMPP |
+| **Recon i analiza sieci:** | Cisco Talos; Check Point Threat Map; Fortinet Threat Map; Nmap; NSE/Lua; Vulscan; Netdiscover; Hping3; Masscan; Zenmap; Sparta; Wireshark; Netcat (nc); Telnet; Scapy; Shodan |
+| **On-path i TLS:** | dsniff; arpspoof; Bettercap; Ettercap; XArp; iptables; SSLStrip; testssl.sh; OpenSSL; DNSSEC; HSTS |
+| **Hasła i skróty:** | John the Ripper; John Jumbo; rar2john; zip2john; pdf2john; Hashcat; oclHashcat; GPUHASH.me; Free Password Hash Cracker; Crunch; CUPP; CeWL; Hydra; Medusa; Ncrack; RockYou; Fail2Ban; cap2hashcat; CUDA; OpenCL |
+| **Social Engineering:** | HTTrack; SEToolkit; HiddenEye; ngrok; Sherlock; Sendmail; Bitly; WinRAR; Digispark; Arduino; Character Map; SpoofCard; KakaDo; Facebrok (historyczny przykład); BadUSB |
+| **Infrastruktura i uprawnienia:** | CVE Details; CVE/MITRE; Exploit DB; SearchSploit; GHDB; Metasploit Framework; msfconsole; msfvenom; Meterpreter; BloodHound; SharpHound; Neo4j; Mimikatz; PsExec; AnyDesk; Regedit; BitLocker; net.exe; bcdedit; GRUB; gcc; g++; sudo; unshadow; FTP/TFTP/SCP; wget; curl |
+| **Web i aplikacje:** | Apache HTTP Server; Nginx; IIS; PHP; ASP.NET; JSP; CGI; HTML; CSS; JavaScript; jQuery; AJAX; Angular; React; Vue; Backbone.js; Node.js; Fiddler; Burp Suite; OWASP ZAP; XSS Hunter; Firefox; Chrome; MySQL; MariaDB; Oracle Database; PostgreSQL; MongoDB; Redis; Cassandra; SQLMap |
+| **Skanery i raportowanie:** | Nikto; Acunetix; Netsparker; Vega; WhatWeb; Wappalyzer; WPScan; CMS Explorer; DirBuster; dirb; BuiltWith; OWASP Top 10; OWASP WSTG; CVSS; MDN; Securitum; The Hacker News |
 
 ## Odnośniki kursowe — publiczne
 
