@@ -1,0 +1,107 @@
+site_name: Ethical Hacking — Knowledge Base
+docs_dir: docs
+theme:
+  name: mkdocs
+nav:
+- Start: index.md
+- Learning Path: learning-path.md
+- Introduction to Ethical Hacking:
+  - Index: 01-introduction/index.md
+  - Ethical Hacking, etyka i zespoły: 01-introduction/ethics.md
+  - Malware, cykl ataku i podatności: 01-introduction/malware-cycle.md
+  - 'Środowisko testowe: Kali, Windows i izolacja': 01-introduction/lab-environment.md
+- Network Scanning:
+  - Index: 02-network-scanning/index.md
+  - Network scanning, Nmap i TCP: 02-network-scanning/nmap.md
+  - Netdiscover, Hping3, Masscan, Zenmap i bannery: 02-network-scanning/tools.md
+- On-Path Attacks:
+  - Index: 03-on-path/index.md
+  - On-path, ARP poisoning, DNS poisoning i port stealing: 03-on-path/arp-dns.md
+  - SSL stripping, HTTPS, HSTS i analiza TLS: 03-on-path/tls.md
+- Brute-Force:
+  - Index: 04-brute-force/index.md
+  - Hasła, funkcje skrótu i typy ataków: 04-brute-force/password-hashes.md
+  - John the Ripper, Hashcat i narzędzia do oceny haseł: 04-brute-force/tools.md
+- Social Engineering:
+  - Index: 05-social-engineering/index.md
+  - Social Engineering — techniki i przeciwdziałanie: 05-social-engineering/social-engineering.md
+- Infrastructure Attacks:
+  - Index: 06-infrastructure/index.md
+  - CVE, SearchSploit i Metasploit Framework: 06-infrastructure/vulnerabilities.md
+  - Lateral movement, EternalBlue i BloodHound: 06-infrastructure/active-directory.md
+- Windows Privilege Escalation:
+  - Index: 07-windows-privilege-escalation/index.md
+  - Windows — uprawnienia, boot, konta i Winlogon: 07-windows-privilege-escalation/windows-privileges.md
+  - Post-exploitation, ukrywanie kont i słabe ACL usług: 07-windows-privilege-escalation/post-exploitation.md
+- Linux Privilege Escalation:
+  - Index: 08-linux-privilege-escalation/index.md
+  - Linux Local PE, GRUB i zabezpieczenie bootowania: 08-linux-privilege-escalation/boot.md
+  - Linux — /etc/passwd, shadow, ACL i uprawnienia: 08-linux-privilege-escalation/permissions.md
+  - Linux Remote PE, race condition i Dirty COW: 08-linux-privilege-escalation/kernel.md
+- Web Application Security Fundamentals:
+  - Index: 09-web-fundamentals/index.md
+  - Web Application Security — HTTP, OWASP i stack aplikacji: 09-web-fundamentals/web-stack.md
+  - HTTP — wiadomości, metody, wersje, kody i nagłówki: 09-web-fundamentals/http.md
+  - Apache2, TLS, certyfikaty i bezpieczna konfiguracja: 09-web-fundamentals/apache-tls.md
+  - Burp Suite, proxy i analiza ruchu WWW: 09-web-fundamentals/burp.md
+- XSS & File Inclusion:
+  - Index: 10-xss-file-inclusion/index.md
+  - JavaScript, DOM, zdarzenia i manipulacja danymi: 10-xss-file-inclusion/javascript.md
+  - Cross-Site Scripting, session hijacking i zabezpieczenia: 10-xss-file-inclusion/xss.md
+  - Local File Inclusion, Remote File Inclusion i directory traversal: 10-xss-file-inclusion/file-inclusion.md
+- SQL Injection:
+  - Index: 11-sql-injection/index.md
+  - Bazy danych, SQL, MySQL i MariaDB: 11-sql-injection/database.md
+  - SQL — operatory, funkcje, filtrowanie i metadane: 11-sql-injection/queries.md
+  - SQL Injection — typy, konsekwencje i prepared statements: 11-sql-injection/sqli.md
+- Penetration Testing:
+  - Index: 12-penetration-testing/index.md
+  - Vulnerability assessment i automatyczne skanery: 12-penetration-testing/scanners.md
+  - Raport pentestu — metodyka, dowody i priorytety: 12-penetration-testing/reporting.md
+  - Regulacje i zgodność — GDPR, PCI DSS, HIPAA, ISO, SOX: 12-penetration-testing/regulations.md
+- Labs:
+  - Index: labs/index.md
+  - EH-01-L1 — Research: labs/eh-01-l1.md
+  - EH-01-L2 — Setting up the Ethical Hacking Environment: labs/eh-01-l2.md
+  - EH-02-L1 — Investigate the Network: labs/eh-02-l1.md
+  - EH-02-L2 — Scanning Using Masscan: labs/eh-02-l2.md
+  - EH-02-L3 — Zenmap Network Scanning: labs/eh-02-l3.md
+  - EH-02-L4 — Python ARP Scanner: labs/eh-02-l4.md
+  - EH-03-L1 — ARP Poisoning: labs/eh-03-l1.md
+  - EH-03-L2 — BetterCap DNS Poisoning: labs/eh-03-l2.md
+  - EH-03-L3 — SSL Strip: labs/eh-03-l3.md
+  - EH-04-L1 — Encrypt Decrypt Hashes: labs/eh-04-l1.md
+  - EH-04-L2 — RAR and Hash Cracking: labs/eh-04-l2.md
+  - EH-04-L3 — Brute-Force Attacks: labs/eh-04-l3.md
+  - EH-05-L1 — HiddenEye: labs/eh-05-l1.md
+  - EH-05-L2 — SFX Implementation: labs/eh-05-l2.md
+  - EH-06-L1 — SearchSploit: labs/eh-06-l1.md
+  - EH-06-L2 — Metasploit: labs/eh-06-l2.md
+  - EH-06-L3 — Metasploit Trojan: labs/eh-06-l3.md
+  - EH-06-L4 — EternalBlue: labs/eh-06-l4.md
+  - EH-07-L1 — Windows Local Privilege Escalation: labs/eh-07-l1.md
+  - EH-07-L2 — Hiding the User: labs/eh-07-l2.md
+  - EH-08-L1 — Linux Local PE and Mitigation: labs/eh-08-l1.md
+  - EH-08-L2 — Linux Remote PE: labs/eh-08-l2.md
+  - EH-09-L1 — Personal HTTP Server: labs/eh-09-l1.md
+  - EH-09-L2 — Intercept and Access: labs/eh-09-l2.md
+  - EH-10-L1 — Cross-Site Scripting: labs/eh-10-l1.md
+  - EH-10-L2 — Local File Inclusion: labs/eh-10-l2.md
+  - EH-10-L3 — LFI within a PDF: labs/eh-10-l3.md
+  - EH-11-L1 — Building a Database: labs/eh-11-l1.md
+  - EH-11-L2 — SQL Injection: labs/eh-11-l2.md
+  - EH-12-L1 — Report Writing: labs/eh-12-l1.md
+  - EH-SP-TALOS — Short Practice — Search in Talos: labs/eh-sp-talos.md
+  - EH-SP-NMAP — Short Practice — Nmap Scan: labs/eh-sp-nmap.md
+  - EH-SP-ONPATH — Short Practice — On-path Attack: labs/eh-sp-onpath.md
+  - EH-SP-SE — Short Practice — Steps of an SE Attack: labs/eh-sp-se.md
+  - EH-SP-NET — Short Practice — Net.exe Utility: labs/eh-sp-net.md
+- Projects:
+  - Index: projects/index.md
+  - Ethical Hacking Final Project — analiza wyników i procedura weryfikacji: projects/final-project.md
+- Reference:
+  - Index: reference/index.md
+  - Programy, technologie i zasoby: reference/resources.md
+  - Protokoły i porty: reference/ports.md
+  - Indeks poleceń i konfiguracji: reference/commands.md
+  - Słownik terminów: reference/glossary.md
