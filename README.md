@@ -4,7 +4,7 @@ Wiedza przeznaczona do  autoryzowanych testów w izolowanych środowiskach. Defi
 
 - [Learning Path](LEARNING-PATH.md)
 
-- [Final Projects: NetAttacker/ARPspoof](docs/projects)
+- [Final Project](docs/projects)
 
 ### Knowledge Base 
 1. [Introduction to Ethical Hacking](docs/01-introduction/index.md)
